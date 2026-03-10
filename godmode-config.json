@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "project_name": "",
+  "project_type": "new",
+  "stack": {
+    "language": "",
+    "framework": "",
+    "database": "",
+    "auth": "",
+    "hosting": "",
+    "package_manager": ""
+  },
+  "testing": {
+    "unit_framework": "",
+    "e2e_framework": "",
+    "coverage_target": 80
+  },
+  "github": {
+    "repo": "",
+    "default_branch": "main",
+    "labels": ["godmode", "P0", "P1", "P2", "bug", "feature", "tech-debt"]
+  },
+  "agents": {
+    "orchestrator": {
+      "check_interval_seconds": 60,
+      "max_iterations": 50,
+      "stall_timeout_minutes": 5
+    },
+    "developer": {
+      "max_files_per_issue": 15,
+      "commit_style": "conventional",
+      "branch_prefix": "feat/"
+    },
+    "qa": {
+      "require_all_pass": true,
+      "flaky_retry_count": 3,
+      "write_new_tests": true
+    },
+    "merge": {
+      "strategy": "squash",
+      "auto_merge": false,
+      "require_qa_pass": true,
+      "delete_branch_after_merge": true
+    },
+    "engineer": {
+      "review_interval_seconds": 300,
+      "max_issues_per_cycle": 5,
+      "security_review": true,
+      "performance_review": true
+    }
+  },
+  "integrations": {
+    "supabase": false,
+    "vercel": false,
+    "railway": false,
+    "stripe": false,
+    "resend": false,
+    "mcps": [],
+    "clis": []
+  },
+  "communication": {
+    "status_dir": ".godmode/status",
+    "logs_dir": ".godmode/logs",
+    "skills_dir": ".godmode/skills",
+    "reports_dir": ".godmode/reports"
+  }
+}
